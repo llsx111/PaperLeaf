@@ -1,12 +1,20 @@
 # 英文文献翻译精读
 
-**[下载 Windows x64 离线安装包 · v1.6.0 · 1.84 GiB](https://github.com/llsx111/PaperLeaf/releases/download/v1.6.0/PaperLeaf-1.6.0-Windows-x64-Offline.zip)**　｜　[查看最新版本](https://github.com/llsx111/PaperLeaf/releases/latest)　｜　[提意见](https://github.com/llsx111/PaperLeaf/issues)
+**[下载完整离线版 · 1.6.1 · Windows x64 · 1.74 GiB](https://github.com/llsx111/PaperLeaf/releases/download/v1.6.1/PaperLeaf-1.6.1-Windows-x64-Offline-Setup.exe)**　｜　**[从 1.6.0 升级 · 2.23 MiB](https://github.com/llsx111/PaperLeaf/releases/download/v1.6.1/PaperLeaf-1.6.1-Windows-x64-Update.exe)**　｜　[发布说明与校验值](https://github.com/llsx111/PaperLeaf/releases/latest)　｜　[提意见](https://github.com/llsx111/PaperLeaf/issues)
 
 读完十篇论文，回头写综述时，你还能找出哪篇文章最先提出了这个问题、哪组实验支持了它、哪句话让你有了新想法吗？
 
 **英文文献翻译精读（研笺 PaperLeaf）** 是一款 Windows 桌面软件。读一篇时，先对照原文翻译，把生词、值得引用的句子和自己的感悟分开记录。读完一组后，把各篇精读笔记放在手边，对照证据，写出这个专题的研究进展。
 
-> **第一次安装**　下载上方 ZIP，全部解压，双击其中的 `PaperLeaf-1.6.0-Windows-x64-Offline-Setup.exe`。安装后在开始菜单打开「研笺 PaperLeaf」。GitHub 的 Source code 压缩包只包含仓库文件。
+> **首次安装**　下载完整离线版，双击运行安装程序，然后从开始菜单打开「研笺 PaperLeaf」。GitHub 自动生成的 Source code 压缩包仅包含仓库文件。
+>
+> **已有 1.6.0**　在「设置与快捷键」中备份资料库并选择「退出研笺」。下载升级包，运行时选择原安装目录，无需重新下载模型。
+
+## 1.6.1 更新
+
+- **在原文上标重点**　选中 PDF 或网页文字，可添加黄色、红色、蓝色底色和下划线。点击标注列表中的条目即可回到原文。标注随资料库备份，原文件保持不变。扫描件需有可选文字层。
+- **用关键词找论文**　论文卡片显示可编辑、可搜索的关键词。从标题推测的词会标明「自动提取」。改进了期刊、发表年份和部分编号式摘要的识别，离线表收录 27 本期刊的影响因子并显示指标年份。
+- **调整阅读界面**　最小化、最大化和关闭按钮移到工具栏，8 套配色可一键切换。翻译和 OCR 模型按需加载，空闲约 90 秒后释放。
 
 ## 从一个研究问题开始
 
